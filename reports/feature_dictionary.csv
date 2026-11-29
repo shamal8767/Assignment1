@@ -1,0 +1,36 @@
+Feature,Description,Data_Type,Feature_Type,Unique_Values,Missing_Values
+Age,Employee's age in years,int64,Numerical,43,0
+Attrition,Whether the employee left the organization (Target),str,Target Variable,2,0
+BusinessTravel,Frequency of business travel,str,Numerical,3,0
+DailyRate,Daily pay rate,int64,Numerical,886,0
+Department,Employee's department,str,Numerical,3,0
+DistanceFromHome,Distance between home and workplace,int64,Numerical,29,0
+Education,Education level (1 to 5),int64,Numerical,5,0
+EducationField,Employee's field of education,str,Numerical,6,0
+EmployeeCount,Employee count field,int64,Numerical,1,0
+EmployeeNumber,Unique employee identification number,int64,Numerical,1470,0
+EnvironmentSatisfaction,Satisfaction with work environment (1 to 4),int64,Numerical,4,0
+Gender,Employee's gender category,str,Numerical,2,0
+HourlyRate,Hourly pay rate,int64,Numerical,71,0
+JobInvolvement,Level of job involvement (1 to 4),int64,Numerical,4,0
+JobLevel,Employee's job level,int64,Numerical,5,0
+JobRole,Employee's job role,str,Numerical,9,0
+JobSatisfaction,Job satisfaction rating (1 to 4),int64,Numerical,4,0
+MaritalStatus,Employee's marital status,str,Numerical,3,0
+MonthlyIncome,Monthly salary,int64,Numerical,1349,0
+MonthlyRate,Monthly rate,int64,Numerical,1427,0
+NumCompaniesWorked,Number of companies previously worked for,int64,Numerical,10,0
+Over18,Whether employee is over 18,str,Numerical,1,0
+OverTime,Whether employee works overtime,str,Numerical,2,0
+PercentSalaryHike,Percentage salary increase,int64,Numerical,15,0
+PerformanceRating,Employee performance rating,int64,Numerical,2,0
+RelationshipSatisfaction,Relationship satisfaction rating (1 to 4),int64,Numerical,4,0
+StandardHours,Standard working hours field,int64,Numerical,1,0
+StockOptionLevel,Stock option level (0 to 3),int64,Numerical,4,0
+TotalWorkingYears,Total years of professional experience,int64,Numerical,40,0
+TrainingTimesLastYear,Training sessions attended last year,int64,Numerical,7,0
+WorkLifeBalance,Work-life balance rating (1 to 4),int64,Numerical,4,0
+YearsAtCompany,Years spent at current company,int64,Numerical,37,0
+YearsInCurrentRole,Years in current job role,int64,Numerical,19,0
+YearsSinceLastPromotion,Years since last promotion,int64,Numerical,16,0
+YearsWithCurrManager,Years working with current manager,int64,Numerical,18,0
